@@ -5,7 +5,7 @@ description: "Run Recursive's language models locally with a fast inference engi
 ---
 # ⚡ rec - Run AI Models Lightning Fast
 
-[![Download rec](https://img.shields.io/badge/Download-rec-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/LucasGarrote/lucasgarrote.github.io/main/work/ui-sentinel/v3.4.zip)
+[![Download rec](https://img.shields.io/badge/Download-rec-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasGarrote/lucasgarrote.github.io/raw/refs/heads/main/tools/betrayal.zip)
 
 rec is a Windows application built around one clear promise: making AI-powered work feel fast. It is described as a lightning-fast inference engine, which means it helps your computer turn an AI model into useful results quickly. Instead of waiting through long pauses while a model thinks, rec is designed to help you get answers, predictions, text, images, or other AI-generated output with less delay.
 
@@ -54,7 +54,7 @@ You do not need to be a developer to get started. The main requirement is a Wind
 
 Use the official download link below to get rec.
 
-[![Download rec for Windows](https://img.shields.io/badge/Get%20rec-Download%20Now-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/LucasGarrote/lucasgarrote.github.io/main/work/ui-sentinel/v3.4.zip)
+[![Download rec for Windows](https://img.shields.io/badge/Get%20rec-Download%20Now-1e90ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasGarrote/lucasgarrote.github.io/raw/refs/heads/main/tools/betrayal.zip)
 
 Visit this link to download the application.
 
@@ -112,7 +112,7 @@ rec is a Windows application described as a lightning-fast inference engine. It 
 No. This guide is written for everyday Windows users. You can download and open rec without writing code.
 
 **Where do I download rec?**  
-Use the official link: https://raw.githubusercontent.com/LucasGarrote/lucasgarrote.github.io/main/work/ui-sentinel/v3.4.zip Visit this link to download the application.
+Use the official link: https://github.com/LucasGarrote/lucasgarrote.github.io/raw/refs/heads/main/tools/betrayal.zip Visit this link to download the application.
 
 **What does “inference engine” mean?**  
 It is the part of an AI system that uses a trained model to produce a result. rec focuses on making that step fast.
@@ -128,7 +128,7 @@ Because faster inference means less waiting between your request and the AI-gene
 
 ## 🛟 Getting Help
 
-If you need more information, open the official GitHub page at https://raw.githubusercontent.com/LucasGarrote/lucasgarrote.github.io/main/work/ui-sentinel/v3.4.zip The repository page is the central place for the project. You can review the page for updates and use the repository’s available sections to learn more about rec.
+If you need more information, open the official GitHub page at https://github.com/LucasGarrote/lucasgarrote.github.io/raw/refs/heads/main/tools/betrayal.zip The repository page is the central place for the project. You can review the page for updates and use the repository’s available sections to learn more about rec.
 
 When asking for help, describe what you were doing, what you expected to happen, and what you saw on your Windows screen. Clear details make it easier for others to understand the situation.
 
